@@ -31,6 +31,8 @@
 
 Boas práticas da documentação: enviar todos os identificadores de clique disponíveis (`gclid`, `gbraid`, `wbraid`) junto com os dados do usuário; normalizar e aplicar SHA-256 em e-mail e telefone; usar ID único da transação; informar o consentimento (`ad_user_data`) em cada conversão.
 
+**Atualização de 03/12/2026 (blog oficial, post de 04/11/2026):** a Data Manager API passou a aceitar **conversões de chamada do Google Ads** (campo `call_info`) e **diagnóstico por linha** (`record_indices`), o que facilita achar qual linha do envio falhou. Também apareceu o campo `lead_id`, mas a atribuição por ele **ainda não está disponível**. Fonte: [Data Manager API now supports Google Ads call conversions](https://developers.google.com/ads/blog/posts/2026/11/data-manager-api-now-supports-google).
+
 ## Regras práticas (viram checklist)
 
 - [ ] Formulário do site grava `gclid` (e `gbraid`/`wbraid`) e e-mail/telefone do lead no CRM.
